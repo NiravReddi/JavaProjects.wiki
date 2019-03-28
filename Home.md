@@ -1,0 +1,1 @@
+# So basic interfaces have been created that show how the software is gonna look to the user. but still its a dead code and needs to be improved by saving the content in back end.all the design has been done on NetBeans IDE.
